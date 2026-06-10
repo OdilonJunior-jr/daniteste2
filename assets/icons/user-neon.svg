@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.1" result="blur"/>
+      <feFlood flood-color="#b8ff18" flood-opacity="0.8"/>
+      <feComposite in2="blur" operator="in" result="softGlow"/>
+      <feMerge>
+        <feMergeNode in="softGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)" stroke="#d7ff57" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="27.5"/>
+    
+<circle cx="32" cy="24" r="7"/>
+<path d="M21.5 45.5c2.2-6.7 7.1-10.5 10.5-10.5s8.3 3.8 10.5 10.5"/>
+
+  </g>
+</svg>

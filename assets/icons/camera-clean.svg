@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <filter id="neon" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feFlood flood-color="#b8ff18" flood-opacity=".78"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#neon)" stroke="#b8ff18" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    
+<path d="M21.5 22l3.1-5h14.8l3.1 5h6.1a5 5 0 0 1 5 5v20a5 5 0 0 1-5 5H15.4a5 5 0 0 1-5-5V27a5 5 0 0 1 5-5h6.1Z"/>
+<circle cx="32" cy="37" r="9"/>
+<circle cx="46" cy="29" r="1.5" fill="#b8ff18" stroke="none"/>
+
+  </g>
+</svg>
